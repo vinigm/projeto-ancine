@@ -1,0 +1,42 @@
+# Pasta de dados - excluir do repositório
+dados/
+
+# Arquivos CSV da ANCINE (muito grandes)
+*.csv
+
+# Arquivos Python temporários
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Gráficos gerados (opcional - remova se quiser versionar)
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Resultados temporários
+resultados_temp/
+temp/
